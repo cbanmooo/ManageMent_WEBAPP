@@ -1,0 +1,399 @@
+﻿Source_File,Discipline,Category,Sub_Type,System_Class,System_Type,Family,Type,Size_Spec,Unit,Qty_Count,Total_Length_m,Total_Area_SqFt,Total_Cost_THB
+003_PEAACAD_ALL_FP,FP,Pipes,BSP,Fire Protection,Fire Protection (BSP),Pipe Types,BSP,25 mm,m,4724,4873.83,0.0,45890.0
+003_PEAACAD_ALL_FP,FP,Pipes,BSP,Fire Protection,Fire Protection (BSP),Pipe Types,BSP,32 mm,m,934,758.38,0.0,19985.0
+003_PEAACAD_ALL_FP,FP,Pipes,BSP,Fire Protection,Fire Protection (BSP),Pipe Types,BSP,40 mm,m,961,745.29,0.0,4255.0
+003_PEAACAD_ALL_FP,FP,Pipes,BSP,Fire Protection,Fire Protection (BSP),Pipe Types,BSP,50 mm,m,505,516.32,0.0,14980.0
+003_PEAACAD_ALL_FP,FP,Pipes,BSP,Fire Protection,Fire Protection (BSP),Pipe Types,BSP,65 mm,m,224,355.0,0.0,5850.0
+003_PEAACAD_ALL_FP,FP,Pipes,BSP,Fire Protection,Fire Protection (BSP),Pipe Types,BSP,80 mm,m,126,274.57,0.0,2360.0
+003_PEAACAD_ALL_FP,FP,Pipes,BSP,Fire Protection,Fire Protection (BSP),Pipe Types,BSP,100 mm,m,185,469.2,0.0,2125.0
+003_PEAACAD_ALL_FP,FP,Pipes,BSP,Fire Protection,Fire Protection (BSP),Pipe Types,BSP,150 mm,m,254,567.13,0.0,34270.0
+003_PEAACAD_ALL_AC,AC,Pipes,Coppertube,Refrigerant,VRF Refrigerant,Pipe Types,Coppertube,6 mm,m,43,93.63,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipes,Coppertube,Refrigerant,VRF Refrigerant,Pipe Types,Coppertube,10 mm,m,488,886.35,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipes,Coppertube,Refrigerant,VRF Refrigerant,Pipe Types,Coppertube,15 mm,m,110,256.58,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipes,Coppertube,Refrigerant,VRF Refrigerant,Pipe Types,Coppertube,18 mm,m,430,871.45,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipes,Coppertube,Refrigerant,VRF Refrigerant,Pipe Types,Coppertube,20 mm,m,194,449.48,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipes,Coppertube,Refrigerant,VRF Refrigerant,Pipe Types,Coppertube,25 mm,m,93,197.43,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipes,Coppertube,Refrigerant,VRF Refrigerant,Pipe Types,Coppertube,32 mm,m,161,458.88,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipes,Coppertube,Refrigerant,VRF Refrigerant,Pipe Types,Coppertube,40 mm,m,63,199.45,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipes,Coppertube,Refrigerant,VRF Refrigerant,Pipe Types,Coppertube,50 mm,m,59,146.07,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipes,PPR-สีเขียว,Domestic Cold Water,CW (PPR),Pipe Types,PPR-สีเขียว,15 mm,m,171,139.15,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipes,PPR-สีเขียว,Domestic Cold Water,CW (PPR),Pipe Types,PPR-สีเขียว,20 mm,m,983,594.3,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipes,PPR-สีเขียว,Domestic Cold Water,CW (PPR),Pipe Types,PPR-สีเขียว,25 mm,m,855,407.1,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipes,PPR-สีเขียว,Domestic Cold Water,CW (PPR),Pipe Types,PPR-สีเขียว,40 mm,m,11,32.1,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipes,PPR-สีเขียว,Domestic Cold Water,CW (PPR),Pipe Types,PPR-สีเขียว,50 mm,m,262,254.64,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipes,PPR-สีเขียว,Domestic Cold Water,CW (PPR),Pipe Types,PPR-สีเขียว,90 mm,m,28,131.93,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipes,PPR-สีเขียว,Domestic Cold Water,CW (PPR),Pipe Types,PPR-สีเขียว,110 mm,m,1,1.47,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipes,PVC CLASS 8.5,Drainage,DrainAC,Pipe Types,PVC CLASS 8.5,35 mm,m,735,1186.31,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipes,PVC CLASS 8.5,Drainage,DrainAC,Pipe Types,PVC CLASS 8.5,150 mm,m,1,6.9,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipes,PVC-สีฟ้า,Sanitary,Sanitary PVC (S/W/V/RL),Pipe Types,PVC-สีฟ้า,35 mm,m,698,638.3,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipes,PVC-สีฟ้า,Sanitary,Sanitary PVC (S/W/V/RL),Pipe Types,PVC-สีฟ้า,55 mm,m,3582,1981.98,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipes,PVC-สีฟ้า,Sanitary,Sanitary PVC (S/W/V/RL),Pipe Types,PVC-สีฟ้า,65 mm,m,52,75.97,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipes,PVC-สีฟ้า,Sanitary,Sanitary PVC (S/W/V/RL),Pipe Types,PVC-สีฟ้า,80 mm,m,1226,811.85,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipes,PVC-สีฟ้า,Sanitary,Sanitary PVC (S/W/V/RL),Pipe Types,PVC-สีฟ้า,100 mm,m,1535,965.77,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipes,RCP-คสล.,Storm Drainage,RCP Ø400,Pipe Types,RCP-คสล.,400 mm,m,63,420.29,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Elbow,AC,Refrigerant,AT_COP_Elbow_Unlock,Standard,6 mmø-6 mmø,pcs,28,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Elbow,AC,Refrigerant,AT_COP_Elbow_Unlock,Standard,10 mmø-10 mmø,pcs,262,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Elbow,AC,Refrigerant,AT_COP_Elbow_Unlock,Standard,15 mmø-15 mmø,pcs,55,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Elbow,AC,Refrigerant,AT_COP_Elbow_Unlock,Standard,18 mmø-18 mmø,pcs,235,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Elbow,AC,Refrigerant,AT_COP_Elbow_Unlock,Standard,20 mmø-20 mmø,pcs,94,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Elbow,AC,Refrigerant,AT_COP_Elbow_Unlock,Standard,25 mmø-25 mmø,pcs,49,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Elbow,AC,Refrigerant,AT_COP_Elbow_Unlock,Standard,32 mmø-32 mmø,pcs,77,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Elbow,AC,Refrigerant,AT_COP_Elbow_Unlock,Standard,40 mmø-40 mmø,pcs,33,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Elbow,AC,Refrigerant,AT_COP_Elbow_Unlock,Standard,50 mmø-50 mmø,pcs,30,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Tee / Wye,AC,Refrigerant,AT_COP_TEEc,Standard,6 mmø-6 mmø-6 mmø,pcs,1,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Tee / Wye,AC,Refrigerant,AT_COP_TEEc,Standard,10 mmø-10 mmø-6 mmø,pcs,5,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Tee / Wye,AC,Refrigerant,AT_COP_TEEc,Standard,10 mmø-10 mmø-10 mmø,pcs,56,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Tee / Wye,AC,Refrigerant,AT_COP_TEEc,Standard,15 mmø-15 mmø-10 mmø,pcs,16,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Tee / Wye,AC,Refrigerant,AT_COP_TEEc,Standard,15 mmø-15 mmø-15 mmø,pcs,2,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Tee / Wye,AC,Refrigerant,AT_COP_TEEc,Standard,18 mmø-18 mmø-10 mmø,pcs,13,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Tee / Wye,AC,Refrigerant,AT_COP_TEEc,Standard,18 mmø-18 mmø-15 mmø,pcs,5,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Tee / Wye,AC,Refrigerant,AT_COP_TEEc,Standard,18 mmø-18 mmø-18 mmø,pcs,28,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Tee / Wye,AC,Refrigerant,AT_COP_TEEc,Standard,20 mmø-20 mmø-10 mmø,pcs,19,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Tee / Wye,AC,Refrigerant,AT_COP_TEEc,Standard,20 mmø-20 mmø-15 mmø,pcs,4,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Tee / Wye,AC,Refrigerant,AT_COP_TEEc,Standard,20 mmø-20 mmø-18 mmø,pcs,19,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Tee / Wye,AC,Refrigerant,AT_COP_TEEc,Standard,20 mmø-20 mmø-20 mmø,pcs,8,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Tee / Wye,AC,Refrigerant,AT_COP_TEEc,Standard,25 mmø-18 mmø-18 mmø,pcs,1,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Tee / Wye,AC,Refrigerant,AT_COP_TEEc,Standard,25 mmø-25 mmø-15 mmø,pcs,2,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Tee / Wye,AC,Refrigerant,AT_COP_TEEc,Standard,25 mmø-25 mmø-18 mmø,pcs,13,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Tee / Wye,AC,Refrigerant,AT_COP_TEEc,Standard,25 mmø-25 mmø-25 mmø,pcs,1,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Tee / Wye,AC,Refrigerant,AT_COP_TEEc,Standard,32 mmø-32 mmø-18 mmø,pcs,15,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Tee / Wye,AC,Refrigerant,AT_COP_TEEc,Standard,32 mmø-32 mmø-20 mmø,pcs,8,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Tee / Wye,AC,Refrigerant,AT_COP_TEEc,Standard,32 mmø-32 mmø-25 mmø,pcs,6,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Tee / Wye,AC,Refrigerant,AT_COP_TEEc,Standard,32 mmø-32 mmø-32 mmø,pcs,8,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Tee / Wye,AC,Refrigerant,AT_COP_TEEc,Standard,40 mmø-40 mmø-18 mmø,pcs,4,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Tee / Wye,AC,Refrigerant,AT_COP_TEEc,Standard,40 mmø-40 mmø-25 mmø,pcs,2,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Tee / Wye,AC,Refrigerant,AT_COP_TEEc,Standard,40 mmø-40 mmø-32 mmø,pcs,5,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Tee / Wye,AC,Refrigerant,AT_COP_TEEc,Standard,40 mmø-40 mmø-40 mmø,pcs,3,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Tee / Wye,AC,Refrigerant,AT_COP_TEEc,Standard,50 mmø-50 mmø-18 mmø,pcs,9,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Tee / Wye,AC,Refrigerant,AT_COP_TEEc,Standard,50 mmø-50 mmø-20 mmø,pcs,4,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Tee / Wye,AC,Refrigerant,AT_COP_TEEc,Standard,50 mmø-50 mmø-50 mmø,pcs,5,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Reducer / Transition,AC,Refrigerant,AT_COP_Transition,Standard,10 mmø-6 mmø,pcs,2,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Reducer / Transition,AC,Refrigerant,AT_COP_Transition,Standard,15 mmø-10 mmø,pcs,17,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Reducer / Transition,AC,Refrigerant,AT_COP_Transition,Standard,18 mmø-6 mmø,pcs,1,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Reducer / Transition,AC,Refrigerant,AT_COP_Transition,Standard,18 mmø-10 mmø,pcs,13,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Reducer / Transition,AC,Refrigerant,AT_COP_Transition,Standard,18 mmø-15 mmø,pcs,9,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Reducer / Transition,AC,Refrigerant,AT_COP_Transition,Standard,20 mmø-10 mmø,pcs,3,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Reducer / Transition,AC,Refrigerant,AT_COP_Transition,Standard,20 mmø-15 mmø,pcs,9,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Reducer / Transition,AC,Refrigerant,AT_COP_Transition,Standard,20 mmø-18 mmø,pcs,28,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Reducer / Transition,AC,Refrigerant,AT_COP_Transition,Standard,25 mmø-18 mmø,pcs,14,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Reducer / Transition,AC,Refrigerant,AT_COP_Transition,Standard,25 mmø-20 mmø,pcs,3,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Reducer / Transition,AC,Refrigerant,AT_COP_Transition,Standard,32 mmø-15 mmø,pcs,1,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Reducer / Transition,AC,Refrigerant,AT_COP_Transition,Standard,32 mmø-18 mmø,pcs,6,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Reducer / Transition,AC,Refrigerant,AT_COP_Transition,Standard,32 mmø-20 mmø,pcs,8,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Reducer / Transition,AC,Refrigerant,AT_COP_Transition,Standard,32 mmø-25 mmø,pcs,16,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Reducer / Transition,AC,Refrigerant,AT_COP_Transition,Standard,40 mmø-25 mmø,pcs,2,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Reducer / Transition,AC,Refrigerant,AT_COP_Transition,Standard,40 mmø-32 mmø,pcs,13,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Reducer / Transition,AC,Refrigerant,AT_COP_Transition,Standard,50 mmø-18 mmø,pcs,1,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Reducer / Transition,AC,Refrigerant,AT_COP_Transition,Standard,50 mmø-32 mmø,pcs,6,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Reducer / Transition,AC,Refrigerant,AT_COP_Transition,Standard,50 mmø-40 mmø,pcs,4,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,25 mmø-25 mmø-25 mmø,pcs,772,0.0,0.0,5450.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,32 mmø-32 mmø-25 mmø,pcs,316,0.0,0.0,5675.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,32 mmø-32 mmø-32 mmø,pcs,79,0.0,0.0,225.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,40 mmø-32 mmø-32 mmø,pcs,4,0.0,0.0,360.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,40 mmø-40 mmø-25 mmø,pcs,278,0.0,0.0,1175.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,40 mmø-40 mmø-32 mmø,pcs,9,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,40 mmø-40 mmø-40 mmø,pcs,171,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,50 mmø-25 mmø-25 mmø,pcs,1,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,50 mmø-40 mmø-40 mmø,pcs,1,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,50 mmø-50 mmø-25 mmø,pcs,122,0.0,0.0,3410.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,50 mmø-50 mmø-32 mmø,pcs,49,0.0,0.0,2015.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,50 mmø-50 mmø-40 mmø,pcs,24,0.0,0.0,155.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,50 mmø-50 mmø-50 mmø,pcs,48,0.0,0.0,1705.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,65 mmø-50 mmø-25 mmø,pcs,2,0.0,0.0,560.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,65 mmø-50 mmø-50 mmø,pcs,1,0.0,0.0,280.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,65 mmø-65 mmø-25 mmø,pcs,34,0.0,0.0,2520.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,65 mmø-65 mmø-32 mmø,pcs,20,0.0,0.0,840.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,65 mmø-65 mmø-40 mmø,pcs,34,0.0,0.0,280.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,65 mmø-65 mmø-50 mmø,pcs,26,0.0,0.0,560.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,65 mmø-65 mmø-65 mmø,pcs,8,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,80 mmø-65 mmø-65 mmø,pcs,1,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,80 mmø-80 mmø-25 mmø,pcs,17,0.0,0.0,710.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,80 mmø-80 mmø-32 mmø,pcs,7,0.0,0.0,710.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,80 mmø-80 mmø-40 mmø,pcs,48,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,80 mmø-80 mmø-50 mmø,pcs,15,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,80 mmø-80 mmø-65 mmø,pcs,2,0.0,0.0,355.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,100 mmø-100 mmø-25 mmø,pcs,38,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,100 mmø-100 mmø-32 mmø,pcs,30,0.0,0.0,580.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,100 mmø-100 mmø-40 mmø,pcs,22,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,100 mmø-100 mmø-50 mmø,pcs,19,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,100 mmø-100 mmø-65 mmø,pcs,5,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,100 mmø-100 mmø-80 mmø,pcs,1,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,100 mmø-100 mmø-100 mmø,pcs,7,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,150 mmø-150 mmø-25 mmø,pcs,32,0.0,0.0,950.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,150 mmø-150 mmø-32 mmø,pcs,27,0.0,0.0,10450.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,150 mmø-150 mmø-40 mmø,pcs,63,0.0,0.0,5700.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,150 mmø-150 mmø-50 mmø,pcs,30,0.0,0.0,12350.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,150 mmø-150 mmø-65 mmø,pcs,6,0.0,0.0,1900.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,150 mmø-150 mmø-80 mmø,pcs,4,0.0,0.0,1900.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,150 mmø-150 mmø-100 mmø,pcs,5,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Tee / Wye,FP,FP,Aur-M_TEE_Reducing - Black steel,Standard,150 mmø-150 mmø-150 mmø,pcs,10,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Cap,SN,<varies>,M_Cap - Generic1,Standard,25 mmø,pcs,105,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Cap,SN,<varies>,M_Cap - Welded - Generic,Standard,20 mmø,pcs,150,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Other Fitting,SN,W,M_Coupling - Generic1,Standard 3,55 mmø-55 mmø,pcs,105,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Other Fitting,AC,Refrigerant,M_Coupling - Generic,Standard,10 mmø-10 mmø,pcs,23,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Other Fitting,AC,Refrigerant,M_Coupling - Generic,Standard,20 mmø-20 mmø,pcs,3,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Other Fitting,AC,Refrigerant,M_Coupling - Generic,Standard,32 mmø-32 mmø,pcs,5,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Elbow,FP,FP,M_Elbow - Welded - Generic1,Standard,25 mmø-25 mmø,pcs,1168,0.0,0.0,4950.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Elbow,FP,FP,M_Elbow - Welded - Generic1,Standard,32 mmø-32 mmø,pcs,78,0.0,0.0,1295.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Elbow,FP,FP,M_Elbow - Welded - Generic1,Standard,40 mmø-40 mmø,pcs,27,0.0,0.0,160.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Elbow,FP,FP,M_Elbow - Welded - Generic1,Standard,50 mmø-50 mmø,pcs,23,0.0,0.0,420.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Elbow,FP,FP,M_Elbow - Welded - Generic1,Standard,65 mmø-65 mmø,pcs,19,0.0,0.0,270.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Elbow,FP,FP,M_Elbow - Welded - Generic1,Standard,80 mmø-80 mmø,pcs,1,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Elbow,FP,FP,M_Elbow - Welded - Generic1,Standard,100 mmø-100 mmø,pcs,22,0.0,0.0,330.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Elbow,FP,FP,M_Elbow - Welded - Generic1,Standard,150 mmø-150 mmø,pcs,43,0.0,0.0,5490.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Elbow,FP,FP,M_Elbow - Welded - UnlockAngle,Standard,25 mmø-25 mmø,pcs,409,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Elbow,FP,FP,M_Elbow - Welded - UnlockAngle,Standard,32 mmø-32 mmø,pcs,15,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Elbow,FP,FP,M_Elbow - Welded - UnlockAngle,Standard,40 mmø-40 mmø,pcs,16,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Elbow,FP,FP,M_Elbow - Welded - UnlockAngle,Standard,50 mmø-50 mmø,pcs,38,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Elbow,FP,FP,M_Elbow - Welded - UnlockAngle,Standard,65 mmø-65 mmø,pcs,16,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Elbow,FP,FP,M_Elbow - Welded - UnlockAngle,Standard,80 mmø-80 mmø,pcs,8,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Elbow,FP,FP,M_Elbow - Welded - UnlockAngle,Standard,100 mmø-100 mmø,pcs,10,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Elbow,FP,FP,M_Elbow - Welded - UnlockAngle,Standard,150 mmø-150 mmø,pcs,5,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Reducer / Transition,SN,W,M_Reducer - PVC - Sch 40 - DWV1,Standard,55 mmø-35 mmø,pcs,104,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Reducer / Transition,SN,W,M_Reducer - PVC - Sch 40 - DWV1,Standard,55 mmø-50 mmø,pcs,93,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Reducer / Transition,SN,RW,M_Reducer - PVC - Sch 40 - DWV1,Standard,100 mmø-80 mmø,pcs,2,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Reducer / Transition,FP,FP,M_Transition - Welded - Generic1,Standard,25 mmø-25 mmø,pcs,17,0.0,0.0,280.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Reducer / Transition,FP,<varies>,M_Transition - Welded - Generic1,Standard,32 mmø-25 mmø,pcs,553,0.0,0.0,6965.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Reducer / Transition,FP,<varies>,M_Transition - Welded - Generic1,Standard,40 mmø-25 mmø,pcs,281,0.0,0.0,100.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Reducer / Transition,FP,<varies>,M_Transition - Welded - Generic1,Standard,40 mmø-32 mmø,pcs,161,0.0,0.0,250.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Reducer / Transition,FP,<varies>,M_Transition - Welded - Generic1,Standard,50 mmø-25 mmø,pcs,39,0.0,0.0,455.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Reducer / Transition,FP,<varies>,M_Transition - Welded - Generic1,Standard,50 mmø-32 mmø,pcs,186,0.0,0.0,9100.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Reducer / Transition,FP,<varies>,M_Transition - Welded - Generic1,Standard,50 mmø-40 mmø,pcs,106,0.0,0.0,420.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Reducer / Transition,FP,FP,M_Transition - Welded - Generic1,Standard,65 mmø-25 mmø,pcs,5,0.0,0.0,140.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Reducer / Transition,FP,FP,M_Transition - Welded - Generic1,Standard,65 mmø-32 mmø,pcs,3,0.0,0.0,140.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Reducer / Transition,FP,FP,M_Transition - Welded - Generic1,Standard,65 mmø-40 mmø,pcs,5,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Reducer / Transition,FP,<varies>,M_Transition - Welded - Generic1,Standard,65 mmø-50 mmø,pcs,58,0.0,0.0,1680.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Reducer / Transition,FP,FP,M_Transition - Welded - Generic1,Standard,65 mmø-65 mmø,pcs,1,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Reducer / Transition,FP,FP,M_Transition - Welded - Generic1,Standard,80 mmø-50 mmø,pcs,1,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Reducer / Transition,FP,FP,M_Transition - Welded - Generic1,Standard,80 mmø-65 mmø,pcs,22,0.0,0.0,376.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Reducer / Transition,FP,FP,M_Transition - Welded - Generic1,Standard,100 mmø-50 mmø,pcs,4,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Reducer / Transition,FP,FP,M_Transition - Welded - Generic1,Standard,100 mmø-65 mmø,pcs,1,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Reducer / Transition,FP,FP,M_Transition - Welded - Generic1,Standard,100 mmø-80 mmø,pcs,21,0.0,0.0,250.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Reducer / Transition,FP,FP,M_Transition - Welded - Generic1,Standard,100 mmø-100 mmø,pcs,1,0.0,0.0,250.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Reducer / Transition,FP,FP,M_Transition - Welded - Generic1,Standard,150 mmø-25 mmø,pcs,1,0.0,0.0,675.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Reducer / Transition,FP,FP,M_Transition - Welded - Generic1,Standard,150 mmø-50 mmø,pcs,1,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Reducer / Transition,FP,FP,M_Transition - Welded - Generic1,Standard,150 mmø-65 mmø,pcs,8,0.0,0.0,0.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Reducer / Transition,FP,FP,M_Transition - Welded - Generic1,Standard,150 mmø-80 mmø,pcs,1,0.0,0.0,675.0
+003_PEAACAD_ALL_FP,FP,Pipe Fittings,Reducer / Transition,FP,FP,M_Transition - Welded - Generic1,Standard,150 mmø-100 mmø,pcs,16,0.0,0.0,675.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Elbow,SN,<varies>,PPR - Elbow,90 PPR-สีเขียว,15 mmø-15 mmø,pcs,169,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Elbow,SN,<varies>,PPR - Elbow,90 PPR-สีเขียว,20 mmø-20 mmø,pcs,558,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Elbow,SN,<varies>,PPR - Elbow,90 PPR-สีเขียว,25 mmø-25 mmø,pcs,374,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Elbow,SN,Hydronic Supply,PPR - Elbow,90 PPR-สีเขียว,40 mmø-40 mmø,pcs,3,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Elbow,SN,<varies>,PPR - Elbow,90 PPR-สีเขียว,50 mmø-50 mmø,pcs,32,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Elbow,SN,Hydronic Supply,PPR - Elbow,90 PPR-สีเขียว,90 mmø-90 mmø,pcs,5,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Reducer / Transition,SN,Hydronic Supply,PPR - Reducer,ข้อต่อตรงลด PPR PN10,20 mmø-15 mmø,pcs,18,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Reducer / Transition,SN,<varies>,PPR - Reducer,ข้อต่อตรงลด PPR PN10,25 mmø-15 mmø,pcs,109,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Reducer / Transition,SN,<varies>,PPR - Reducer,ข้อต่อตรงลด PPR PN10,25 mmø-20 mmø,pcs,20,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Reducer / Transition,SN,Hydronic Supply,PPR - Reducer,ข้อต่อตรงลด PPR PN10,40 mmø-20 mmø,pcs,2,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Reducer / Transition,SN,<varies>,PPR - Reducer,ข้อต่อตรงลด PPR PN10,50 mmø-15 mmø,pcs,10,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Reducer / Transition,SN,<varies>,PPR - Reducer,ข้อต่อตรงลด PPR PN10,50 mmø-20 mmø,pcs,21,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Reducer / Transition,SN,<varies>,PPR - Reducer,ข้อต่อตรงลด PPR PN10,50 mmø-25 mmø,pcs,43,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Reducer / Transition,SN,Hydronic Supply,PPR - Reducer,ข้อต่อตรงลด PPR PN10,50 mmø-50 mmø,pcs,1,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Reducer / Transition,SN,Hydronic Supply,PPR - Reducer,ข้อต่อตรงลด PPR PN10,90 mmø-20 mmø,pcs,1,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Reducer / Transition,SN,Hydronic Supply,PPR - Reducer,ข้อต่อตรงลด PPR PN10,90 mmø-40 mmø,pcs,1,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,<varies>,PPR - Tee,สามทาง Tee PPR-สีเขียว,20 mmø-20 mmø-20 mmø,pcs,84,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,<varies>,PPR - Tee,สามทาง Tee PPR-สีเขียว,25 mmø-20 mmø-20 mmø,pcs,154,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,<varies>,PPR - Tee,สามทาง Tee PPR-สีเขียว,25 mmø-25 mmø-20 mmø,pcs,122,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,<varies>,PPR - Tee,สามทาง Tee PPR-สีเขียว,25 mmø-25 mmø-25 mmø,pcs,120,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,Hydronic Supply,PPR - Tee,สามทาง Tee PPR-สีเขียว,40 mmø-40 mmø-20 mmø,pcs,5,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,Hydronic Supply,PPR - Tee,สามทาง Tee PPR-สีเขียว,40 mmø-40 mmø-40 mmø,pcs,1,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,Hydronic Supply,PPR - Tee,สามทาง Tee PPR-สีเขียว,50 mmø-50 mmø-15 mmø,pcs,1,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,<varies>,PPR - Tee,สามทาง Tee PPR-สีเขียว,50 mmø-50 mmø-20 mmø,pcs,30,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,<varies>,PPR - Tee,สามทาง Tee PPR-สีเขียว,50 mmø-50 mmø-25 mmø,pcs,66,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,<varies>,PPR - Tee,สามทาง Tee PPR-สีเขียว,50 mmø-50 mmø-50 mmø,pcs,51,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,Hydronic Supply,PPR - Tee,สามทาง Tee PPR-สีเขียว,90 mmø-90 mmø-20 mmø,pcs,2,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,Hydronic Supply,PPR - Tee,สามทาง Tee PPR-สีเขียว,90 mmø-90 mmø-90 mmø,pcs,2,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,Hydronic Supply,PPR - Tee,สามทาง Tee PPR-สีเขียว,110 mmø-90 mmø-90 mmø,pcs,1,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Elbow,SN,<varies>,PVC_Sanitary_Double45_AT,PVC_Sanitary_Double45_AT,55 mmø-55 mmø,pcs,352,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Elbow,SN,RW,PVC_Sanitary_Double45_AT,PVC_Sanitary_Double45_AT,65 mmø-65 mmø,pcs,1,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Elbow,SN,<varies>,PVC_Sanitary_Double45_AT,PVC_Sanitary_Double45_AT,80 mmø-80 mmø,pcs,78,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Elbow,SN,<varies>,PVC_Sanitary_Double45_AT,PVC_Sanitary_Double45_AT,100 mmø-100 mmø,pcs,220,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Reducer / Transition,SN,<varies>,PVC_Sanitary_Reducer_AT,Standard,55 mmø-35 mmø,pcs,167,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Reducer / Transition,SN,RW,PVC_Sanitary_Reducer_AT,Standard,65 mmø-55 mmø,pcs,9,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Reducer / Transition,SN,W,PVC_Sanitary_Reducer_AT,Standard,80 mmø-55 mmø,pcs,19,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Reducer / Transition,SN,S,PVC_Sanitary_Reducer_AT,Standard,100 mmø-55 mmø,pcs,1,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Reducer / Transition,SN,RW,PVC_Sanitary_Reducer_AT,Standard,100 mmø-80 mmø,pcs,12,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,<varies>,PVC_Sanitary_T_Reducing_AT,ข้อต่อสามทาง Tee PVC C13.5 BC,35 mmø-35 mmø-35 mmø,pcs,87,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,<varies>,PVC_Sanitary_T_Reducing_AT,ข้อต่อสามทาง Tee PVC C13.5 BC,55 mmø-55 mmø-35 mmø,pcs,43,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,<varies>,PVC_Sanitary_T_Reducing_AT,ข้อต่อสามทาง Tee PVC C13.5 BC,55 mmø-55 mmø-55 mmø,pcs,255,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,<varies>,PVC_Sanitary_T_Reducing_AT,ข้อต่อสามทาง Tee PVC C13.5 BC,80 mmø-80 mmø-55 mmø,pcs,8,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,S,PVC_Sanitary_T_Reducing_AT,ข้อต่อสามทาง Tee PVC C13.5 BC,100 mmø-100 mmø-55 mmø,pcs,40,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,RW,PVC_Sanitary_T_Reducing_AT,ข้อต่อสามทาง Tee PVC C13.5 BC,100 mmø-100 mmø-65 mmø,pcs,9,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,S,PVC_Sanitary_T_Reducing_AT,ข้อต่อสามทาง Tee PVC C13.5 BC,100 mmø-100 mmø-100 mmø,pcs,1,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,W,PVC_Sanitary_TY_Equal_AT,PVC_Sanitary_TY_Reducing_AT,80 mmø-80 mmø-80 mmø,pcs,6,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Pipe Fittings,Tee / Wye,AC,DrainAC,PVC_Sanitary_TY_Equal_AT,ข้อต่อสามทาง Tee PVC C13.5 BC,35 mmø-35 mmø-35 mmø,pcs,126,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,Undefined,PVC_Sanitary_TY_Equal_AT,ข้อต่อสามทาง Tee PVC C13.5 BC,50 mmø-50 mmø-50 mmø,pcs,1,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,<varies>,PVC_Sanitary_TY_Equal_AT,ข้อต่อสามทาง Tee PVC C13.5 BC,55 mmø-55 mmø-55 mmø,pcs,195,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,W,PVC_Sanitary_TY_Equal_AT,ข้อต่อสามทาง Tee PVC C13.5 BC,80 mmø-80 mmø-55 mmø,pcs,39,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,<varies>,PVC_Sanitary_TY_Equal_AT,ข้อต่อสามทาง Tee PVC C13.5 BC,80 mmø-80 mmø-80 mmø,pcs,178,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,<varies>,PVC_Sanitary_TY_Equal_AT,ข้อต่อสามทาง Tee PVC C13.5 BC,100 mmø-100 mmø-100 mmø,pcs,311,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,<varies>,PVC_Sanitary_TY_Reducing_AT,PVC_Sanitary_TY_Reducing_AT,80 mmø-80 mmø-55 mmø,pcs,249,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,<varies>,PVC_Sanitary_TY_Reducing_AT,PVC_Sanitary_TY_Reducing_AT,100 mmø-100 mmø-55 mmø,pcs,113,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,<varies>,PVC_Sanitary_TY_Reducing_AT,PVC_Sanitary_TY_Reducing_AT,100 mmø-100 mmø-80 mmø,pcs,35,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Elbow,SN,<varies>,SCG-PVC-ELBOW 45&90 DR,"35mm (1 1/4"""") - 300mm (12"")",35 mmø-35 mmø,pcs,755,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Elbow,SN,<varies>,SCG-PVC-ELBOW 45&90 DR,"35mm (1 1/4"""") - 300mm (12"")",55 mmø-55 mmø,pcs,1117,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Elbow,SN,<varies>,SCG-PVC-ELBOW 45&90 DR,"35mm (1 1/4"""") - 300mm (12"")",65 mmø-65 mmø,pcs,34,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Elbow,SN,<varies>,SCG-PVC-ELBOW 45&90 DR,"35mm (1 1/4"""") - 300mm (12"")",80 mmø-80 mmø,pcs,291,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Elbow,SN,<varies>,SCG-PVC-ELBOW 45&90 DR,"35mm (1 1/4"""") - 300mm (12"")",100 mmø-100 mmø,pcs,413,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,W,SCG-PVC-Y DR,ข้อต่อสามทาง Tee PVC C13.5,55 mmø-55 mmø-55 mmø,pcs,104,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,<varies>,SCG-PVC-Y DR,ข้อต่อสามทาง Tee PVC C13.5,80 mmø-80 mmø-80 mmø,pcs,20,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,RW,SCG-PVC-Y DR,ข้อต่อสามทาง Tee PVC C13.5,100 mmø-80 mmø-80 mmø,pcs,3,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,<varies>,SCG-PVC-Y DR,ข้อต่อสามทาง Tee PVC C13.5,100 mmø-100 mmø-80 mmø,pcs,8,0.0,0.0,0.0
+003_PEAACAD_ALL_SN,SN,Pipe Fittings,Tee / Wye,SN,<varies>,SCG-PVC-Y DR,ข้อต่อสามทาง Tee PVC C13.5,100 mmø-100 mmø-100 mmø,pcs,8,0.0,0.0,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Fresh Air,Rectangular Duct,Default,150.00 mm x 100.00 mm,ft²,6,24.87,133.83,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Default,150.00 mm x 200.00 mm,ft²,2,0.96,7.24,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Default,150.00 mm x 250.00 mm,ft²,2,1.56,13.43,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Default,165.00 mm x 186.00 mm,ft²,32,3.4,25.71,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Default,186.00 mm x 165.00 mm,ft²,1,0.05,0.37,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Fresh Air,Rectangular Duct,Default,200.00 mm x 50.00 mm,ft²,8,19.6,105.48,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Default,200.00 mm x 100.00 mm,ft²,79,108.17,698.57,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Default,200.00 mm x 150.00 mm,ft²,226,184.96,1393.64,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Default,250.00 mm x 150.00 mm,ft²,49,81.01,697.58,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Default,250.00 mm x 200.00 mm,ft²,28,45.01,436.0,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Fresh Air,Rectangular Duct,Default,300.00 mm x 150.00 mm,ft²,14,40.43,391.65,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Default,300.00 mm x 200.00 mm,ft²,11,23.61,254.15,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Supply Air,Rectangular Duct,Default,300.00 mm x 250.00 mm,ft²,5,4.65,55.12,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Default,350.00 mm x 150.00 mm,ft²,31,50.19,540.29,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Default,350.00 mm x 200.00 mm,ft²,60,178.22,2110.19,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Supply Air,Rectangular Duct,Default,350.00 mm x 250.00 mm,ft²,29,28.19,364.18,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Default,400.00 mm x 150.00 mm,ft²,8,14.27,169.01,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Default,400.00 mm x 200.00 mm,ft²,33,87.79,1133.96,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Default,400.00 mm x 250.00 mm,ft²,21,49.41,691.35,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Default,400.00 mm x 300.00 mm,ft²,26,79.61,1199.66,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Default,450.00 mm x 200.00 mm,ft²,2,4.79,66.96,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Default,450.00 mm x 250.00 mm,ft²,7,22.11,333.25,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Fresh Air,Rectangular Duct,Default,450.00 mm x 300.00 mm,ft²,1,8.25,133.18,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Default,500.00 mm x 250.00 mm,ft²,23,101.1,1632.31,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Default,500.00 mm x 300.00 mm,ft²,16,42.66,734.7,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Default,550.00 mm x 250.00 mm,ft²,10,27.07,466.27,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Default,550.00 mm x 300.00 mm,ft²,14,32.57,595.92,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Default,600.00 mm x 250.00 mm,ft²,2,5.0,91.48,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Default,600.00 mm x 300.00 mm,ft²,5,8.19,158.6,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Default,600.00 mm x 350.00 mm,ft²,5,9.92,202.84,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Return Air,Rectangular Duct,Default,650.00 mm x 250.00 mm,ft²,2,4.69,90.88,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Return Air,Rectangular Duct,Default,700.00 mm x 300.00 mm,ft²,1,7.57,162.97,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Default,700.00 mm x 350.00 mm,ft²,12,38.09,861.08,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Supply Air,Rectangular Duct,Default,700.00 mm x 400.00 mm,ft²,4,14.54,344.4,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Default,750.00 mm x 400.00 mm,ft²,11,34.02,842.24,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Default,800.00 mm x 400.00 mm,ft²,6,15.98,412.88,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Supply Air,Rectangular Duct,Default,800.00 mm x 450.00 mm,ft²,1,3.48,93.74,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Default,850.00 mm x 400.00 mm,ft²,5,11.52,310.01,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Supply Air,Rectangular Duct,Default,850.00 mm x 450.00 mm,ft²,3,4.31,120.48,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Supply Air,Rectangular Duct,Default,1000.00 mm x 450.00 mm,ft²,2,5.52,172.42,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Fresh Air,Rectangular Duct,Default,1050.00 mm x 350.00 mm,ft²,1,1.7,51.38,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Supply Air,Rectangular Duct,Default,1050.00 mm x 400.00 mm,ft²,4,6.15,191.83,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Fresh Air,Rectangular Duct,Default,1050.00 mm x 500.00 mm,ft²,1,1.9,63.46,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Return Air,Rectangular Duct,Default,1100.00 mm x 400.00 mm,ft²,4,14.85,479.53,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Supply Air,Rectangular Duct,Default,1100.00 mm x 450.00 mm,ft²,4,5.3,176.85,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Return Air,Rectangular Duct,Default,1150.00 mm x 400.00 mm,ft²,1,7.85,262.06,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Return Air,Rectangular Duct,Default,1200.00 mm x 450.00 mm,ft²,1,5.26,186.96,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Supply Air,Rectangular Duct,Default,1200.00 mm x 500.00 mm,ft²,1,4.19,153.16,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Return Air,Rectangular Duct,Default,1250.00 mm x 450.00 mm,ft²,2,14.24,521.01,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Default,1300.00 mm x 500.00 mm,ft²,2,9.57,370.76,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Return Air,Rectangular Duct,Default,1350.00 mm x 400.00 mm,ft²,1,0.57,21.65,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Return Air,Rectangular Duct,Default,1650.00 mm x 600.00 mm,ft²,2,13.57,657.25,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Fresh Air,Rectangular Duct,Duct_GalV#24,150.00 mm x 100.00 mm,ft²,17,20.7,111.42,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Fresh Air,Rectangular Duct,Duct_GalV#24,200.00 mm x 100.00 mm,ft²,20,28.63,184.9,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Duct_GalV#24,200.00 mm x 150.00 mm,ft²,1,1.64,12.36,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Fresh Air,Rectangular Duct,Duct_GalV#24,250.00 mm x 100.00 mm,ft²,6,8.89,66.99,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Fresh Air,Rectangular Duct,Duct_GalV#24,250.00 mm x 150.00 mm,ft²,9,20.65,177.78,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Duct_GalV#24,250.00 mm x 200.00 mm,ft²,7,14.5,140.49,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Duct_GalV#24,300.00 mm x 150.00 mm,ft²,5,11.01,106.65,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Duct_GalV#24,300.00 mm x 200.00 mm,ft²,15,14.66,157.83,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Supply Air,Rectangular Duct,Duct_GalV#24,300.00 mm x 250.00 mm,ft²,1,2.91,34.44,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Duct_GalV#24,350.00 mm x 150.00 mm,ft²,1,2.04,21.93,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Duct_GalV#24,350.00 mm x 200.00 mm,ft²,6,9.17,108.6,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Duct_GalV#24,400.00 mm x 200.00 mm,ft²,4,20.18,260.64,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Supply Air,Rectangular Duct,Duct_GalV#24,400.00 mm x 250.00 mm,ft²,5,8.36,116.95,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Supply Air,Rectangular Duct,Duct_GalV#24,400.00 mm x 300.00 mm,ft²,1,2.57,38.71,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Fresh Air,Rectangular Duct,Duct_GalV#24,450.00 mm x 200.00 mm,ft²,1,0.33,4.65,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Duct_GalV#24,450.00 mm x 250.00 mm,ft²,4,15.72,236.93,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Fresh Air,Rectangular Duct,Duct_GalV#24,500.00 mm x 250.00 mm,ft²,5,9.71,156.81,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Supply Air,Rectangular Duct,Duct_GalV#24,500.00 mm x 300.00 mm,ft²,1,1.45,25.02,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Supply Air,Rectangular Duct,Duct_GalV#24,550.00 mm x 300.00 mm,ft²,7,8.31,152.15,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Fresh Air,Rectangular Duct,Duct_GalV#24,600.00 mm x 350.00 mm,ft²,1,0.32,6.54,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Fresh Air,Rectangular Duct,Duct_GalV#24,650.00 mm x 300.00 mm,ft²,1,0.12,2.45,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Fresh Air,Rectangular Duct,Duct_GalV#24,700.00 mm x 300.00 mm,ft²,3,0.31,6.68,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Fresh Air,Rectangular Duct,Duct_GalV#24,700.00 mm x 350.00 mm,ft²,2,0.24,5.43,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Duct_PID#24,150.00 mm x 150.00 mm,ft²,12,32.64,210.78,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Duct_PID#24,165.00 mm x 186.00 mm,ft²,6,1.12,8.45,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Duct_PID#24,186.00 mm x 165.00 mm,ft²,11,1.14,8.62,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Duct_PID#24,200.00 mm x 100.00 mm,ft²,6,8.08,52.2,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Duct_PID#24,200.00 mm x 150.00 mm,ft²,4,3.12,23.47,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Duct_PID#24,200.00 mm x 200.00 mm,ft²,26,2.85,24.55,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Duct_PID#24,248.00 mm x 150.00 mm,ft²,1,0.12,1.05,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Duct_PID#24,250.00 mm x 150.00 mm,ft²,77,44.64,384.38,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Duct_PID#24,250.00 mm x 200.00 mm,ft²,10,8.32,80.64,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Duct_PID#24,250.00 mm x 500.00 mm,ft²,1,0.07,1.15,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Duct_PID#24,300.00 mm x 150.00 mm,ft²,26,33.13,320.98,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Duct_PID#24,300.00 mm x 200.00 mm,ft²,49,58.32,627.76,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Duct_PID#24,350.00 mm x 200.00 mm,ft²,49,37.57,444.84,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Supply Air,Rectangular Duct,Duct_PID#24,395.00 mm x 200.00 mm,ft²,4,0.67,8.64,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Duct_PID#24,400.00 mm x 150.00 mm,ft²,3,7.72,91.36,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Duct_PID#24,400.00 mm x 200.00 mm,ft²,10,8.49,109.7,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Duct_PID#24,400.00 mm x 400.00 mm,ft²,10,0.7,12.07,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Duct_PID#24,450.00 mm x 250.00 mm,ft²,9,13.71,206.59,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Duct_PID#24,450.00 mm x 300.00 mm,ft²,12,13.96,225.4,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Duct_PID#24,500.00 mm x 250.00 mm,ft²,11,24.82,400.71,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Duct_PID#24,500.00 mm x 300.00 mm,ft²,12,3.76,64.78,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Return Air,Rectangular Duct,Duct_PID#24,500.00 mm x 350.00 mm,ft²,2,1.52,27.89,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Supply Air,Rectangular Duct,Duct_PID#24,550.00 mm x 300.00 mm,ft²,4,1.96,35.9,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Duct_PID#24,600.00 mm x 300.00 mm,ft²,7,26.12,506.0,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Return Air,Rectangular Duct,Duct_PID#24,600.00 mm x 350.00 mm,ft²,6,8.68,177.46,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Duct_PID#24,600.00 mm x 800.00 mm,ft²,2,0.39,11.77,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Duct_PID#24,650.00 mm x 300.00 mm,ft²,7,12.86,262.93,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Duct_PID#24,650.00 mm x 350.00 mm,ft²,1,2.53,54.54,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Duct_PID#24,650.00 mm x 650.00 mm,ft²,3,0.34,9.51,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Return Air,Rectangular Duct,Duct_PID#24,700.00 mm x 200.00 mm,ft²,3,0.81,15.62,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Supply Air,Rectangular Duct,Duct_PID#24,700.00 mm x 300.00 mm,ft²,7,4.69,100.94,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Duct_PID#24,700.00 mm x 400.00 mm,ft²,1,0.03,0.71,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Duct_PID#24,800.00 mm x 300.00 mm,ft²,2,5.77,136.66,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Duct_PID#24,800.00 mm x 400.00 mm,ft²,1,2.38,61.6,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Duct_PID#24,850.00 mm x 400.00 mm,ft²,1,0.1,2.72,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Duct_PID#24,1000.00 mm x 400.00 mm,ft²,1,2.79,84.12,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Duct_PID#24,1050.00 mm x 450.00 mm,ft²,1,2.36,76.35,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Return Air,Rectangular Duct,Duct_PID#24,1200.00 mm x 250.00 mm,ft²,2,0.35,10.84,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,<varies>,Rectangular Duct,Duct_PID#24,1200.00 mm x 300.00 mm,ft²,8,1.69,54.62,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Duct_PID#24,1250.00 mm x 500.00 mm,ft²,1,3.23,121.82,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Duct_PID#24,1700.00 mm x 400.00 mm,ft²,1,0.2,9.23,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Rectangular Duct,HVAC,Exhaust Air,Rectangular Duct,Duct_PID#24,2200.00 mm x 800.00 mm,ft²,1,0.05,3.23,0.0
+003_PEAACAD_ALL_AC,AC,Ducts,Round Duct,HVAC,Exhaust Air,Round Duct,Default,Round,ft²,49,6.76,45.7,0.0
+003_PEAACAD_ALL_AC,AC,Duct Fittings,Duct Tee / Tap,HVAC,<varies>,3WAYUnlock_ITE,3 ทาง,<varies>,pcs,48,0.0,1226.87,0.0
+003_PEAACAD_ALL_AC,AC,Duct Fittings,Duct Tee / Tap,HVAC,Supply Air,3WAYUnlock_ITEre01,3 ทาง,700 mmx350 mm-500 mmx300 mm-400 mmx300 mm-400 mmx300 mm,pcs,1,0.0,36.04,0.0
+003_PEAACAD_ALL_AC,AC,Duct Fittings,Duct Fitting,HVAC,<varies>,AC_TWOWAY,2 ทาง,<varies>,pcs,25,0.0,221.97,0.0
+003_PEAACAD_ALL_AC,AC,Duct Fittings,Duct Fitting,HVAC,<varies>,Branch Take-off with Split Damper 2,2 ทาง,<varies>,pcs,31,0.0,347.78,0.0
+003_PEAACAD_ALL_AC,AC,Duct Fittings,Duct Fitting,HVAC,<varies>,Branch Take-off with Split Damper_radius 100,Branch,<varies>,pcs,30,0.0,199.88,0.0
+003_PEAACAD_ALL_AC,AC,Duct Fittings,Duct Fitting,HVAC,<varies>,DuctFitting-Rectangular-W_BranchSplitDamper_ITE,3 ทาง,<varies>,pcs,11,0.0,213.92,0.0
+003_PEAACAD_ALL_AC,AC,Duct Fittings,Duct Elbow,HVAC,<varies>,M_Rectangular Elbow - Radius-Flange,งอ 90,<varies>,pcs,234,0.0,190.79,0.0
+003_PEAACAD_ALL_AC,AC,Duct Fittings,Duct Tee / Tap,HVAC,<varies>,M_Rectangular Tap - Beveled Spliter With Slip1,Standard 2,<varies>,pcs,297,0.0,268.8,0.0
+003_PEAACAD_ALL_AC,AC,Duct Fittings,Duct Transition,HVAC,<varies>,M_Rectangular to Round Transition - Angle1,30 Degree,<varies>,pcs,83,0.0,101.04,0.0
+003_PEAACAD_ALL_AC,AC,Duct Fittings,Duct Transition,HVAC,<varies>,M_Rectangular to Round Transition - Angle1,45 Degree,<varies>,pcs,48,0.0,53.29,0.0
+003_PEAACAD_ALL_AC,AC,Duct Fittings,Duct Transition,HVAC,Exhaust Air,M_Rectangular to Round Transition - Angle,45 Degree,<varies>,pcs,32,0.0,55.73,0.0
+003_PEAACAD_ALL_AC,AC,Duct Fittings,Duct Transition,HVAC,Exhaust Air,M_Rectangular to Round Transition - Angle,60 Degree,<varies>,pcs,5,0.0,7.74,0.0
+003_PEAACAD_ALL_AC,AC,Duct Fittings,Duct Transition,HVAC,<varies>,M_Rectangular Transition - Angle1,ข้อลด,<varies>,pcs,221,0.0,457.19,0.0
+003_PEAACAD_ALL_AC,AC,Duct Fittings,Duct Transition,HVAC,<varies>,M_Rectangular Transition - Angle,60 Degree,<varies>,pcs,9,0.0,53.09,0.0
+003_PEAACAD_ALL_AC,AC,Duct Fittings,Duct Transition,HVAC,<varies>,M_Round Transition - Angle1,45 Degree,<varies>,pcs,40,0.0,27.13,0.0
+003_PEAACAD_ALL_EE,EE,Conduits,EMT Conduit (Normal),Electrical,Normal,Conduit with Fittings,"thw 2x2.5 in 1/2"" EMT",16 mm,pcs,471,0.0,0.0,0.0
+003_PEAACAD_ALL_EE,EE,Conduits,EMT Conduit (Normal),Electrical,<varies>,Conduit with Fittings,"thw 2x2.5/G2.5 in 1/2"" EMT",16 mm,pcs,794,0.0,0.0,0.0
+003_PEAACAD_ALL_EE,EE,Conduits,EMT Conduit (EM),Electrical,EM,Conduit with Fittings,"thw 2x2.5/G2.5 in 1/2"" EMT (EM)",16 mm,pcs,327,0.0,0.0,0.0
+003_PEAACAD_ALL_EE,EE,Conduits,IMC Conduit,Electrical,Normal,Conduit with Fittings,"thw 2x2.5/G2.5 in 1/2"" IMC",16 mm,pcs,29,0.0,0.0,0.0
+003_PEAACAD_ALL_EE,EE,Conduits,EMT Conduit (Normal),Electrical,Normal,Conduit with Fittings,"thw 2x4.0/G2.5 in 1/2"" EMT",16 mm,pcs,576,0.0,0.0,0.0
+003_PEAACAD_ALL_EE,EE,Conduits,EMT Conduit (Normal),Electrical,Normal,Conduit with Fittings,"thw 3x2.5 in 1/2"" EMT",16 mm,pcs,12,0.0,0.0,0.0
+003_PEAACAD_ALL_EE,EE,Conduits,EMT Conduit (Normal),Electrical,Normal,Conduit with Fittings,"thw 3x2.5/G2.5 in 1/2"" EMT",16 mm,pcs,153,0.0,0.0,0.0
+003_PEAACAD_ALL_EE,EE,Conduits,EMT Conduit (EM),Electrical,EM,Conduit with Fittings,"thw 3x2.5/G2.5 in 1/2"" EMT (EM)",16 mm,pcs,67,0.0,0.0,0.0
+003_PEAACAD_ALL_EE,EE,Conduits,IMC Conduit,Electrical,Normal,Conduit with Fittings,"thw 3x2.5/G2.5 in 1/2"" IMC",16 mm,pcs,3,0.0,0.0,0.0
+003_PEAACAD_ALL_EE,EE,Conduits,EMT Conduit (Normal),Electrical,Normal,Conduit with Fittings,"thw 4x2.5 in 1/2"" EMT",16 mm,pcs,1,0.0,0.0,0.0
+003_PEAACAD_ALL_EE,EE,Conduits,EMT Conduit (Normal),Electrical,Normal,Conduit with Fittings,"thw 4x2.5/G2.5 in 1/2"" EMT",16 mm,pcs,13,0.0,0.0,0.0
+003_PEAACAD_ALL_EE,EE,Conduits,EMT Conduit (EM),Electrical,EM,Conduit with Fittings,"thw 4x2.5/G2.5 in 1/2"" EMT (EM)",16 mm,pcs,14,0.0,0.0,0.0
+003_PEAACAD_ALL_EE,EE,Conduits,EMT Conduit (Normal),Electrical,Normal,Conduit with Fittings,"thw 5x2.5/G2.5 in 3/4"" EMT",21 mm,pcs,3,0.0,0.0,0.0
+003_PEAACAD_ALL_EE,EE,Conduits,EMT Conduit (EM),Electrical,EM,Conduit with Fittings,"thw 5x2.5/G2.5 in 3/4"" EMT (EM)",21 mm,pcs,9,0.0,0.0,0.0
+003_PEAACAD_ALL_EE,EE,Conduits,EMT Conduit (EM),Electrical,EM,Conduit with Fittings,"thw 6x2.5/G2.5 in 3/4"" EMT (EM)",21 mm,pcs,7,0.0,0.0,0.0
+003_PEAACAD_ALL_EE,EE,Conduit Fittings,Square Box / J-Box,Electrical,Electrical,AT_EE_BX_THStd,TH Std (Auto-Size),<varies>,pcs,180,0.0,0.0,0.0
+003_PEAACAD_ALL_EE,EE,Conduit Fittings,Square Box / J-Box,Electrical,Electrical,AT_EE_BX_THStd_TEE,TH Std (Auto-Size),<varies>,pcs,217,0.0,0.0,0.0
+003_PEAACAD_ALL_EE,EE,Conduit Fittings,Conduit Bend / Elbow,Electrical,Electrical,AT_EE_EL_THStd,TH_EIT_EMT_Bend,<varies>,pcs,1430,0.0,0.0,0.0
+003_PEAACAD_ALL_EE,EE,Conduit Fittings,Conduit Coupling,Electrical,Electrical,M_Conduit Coupling - Steel1,Standard 2,<varies>,pcs,13,0.0,0.0,0.0
+003_PEAACAD_ALL_EE,EE,Conduit Fittings,Conduit Bend / Elbow,Electrical,Electrical,M_Conduit Elbow - Plain End - PVC1,Standard 2,16 mmø-16 mmø,pcs,5,0.0,0.0,0.0
+003_PEAACAD_ALL_EE,EE,Conduit Fittings,Square Box / J-Box,Electrical,Electrical,M_Conduit Junction Box - Cross - Aluminum1,Standard 2,16 mmø-16 mmø-16 mmø-16 mmø,pcs,34,0.0,0.0,0.0
+003_PEAACAD_ALL_EE,EE,Conduit Fittings,Square Box / J-Box,Electrical,Electrical,M_Conduit Junction Box - Cross - Aluminum,Standard,16 mmø-16 mmø-16 mmø-16 mmø,pcs,108,0.0,0.0,0.0
+003_PEAACAD_ALL_EE,EE,Conduit Fittings,Square Box / J-Box,Electrical,Electrical,M_Conduit Junction Box - Tee - Aluminum1,Standard 2,16 mmø-16 mmø-16 mmø,pcs,1,0.0,0.0,0.0
+003_PEAACAD_ALL_EE,EE,Conduit Fittings,Square Box / J-Box,Electrical,Electrical,M_Conduit Junction Box - Tee - PVC1,Standard 2,16 mmø-16 mmø-16 mmø,pcs,3,0.0,0.0,0.0

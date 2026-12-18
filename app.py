@@ -23,6 +23,7 @@ DISCIPLINE_LABELS = {
     "FP": "FP - ระบบป้องกันอัคคีภัย",
     "SN": "SN - ระบบสุขาภิบาล",
     "AC": "AC - ระบบปรับอากาศและระบายอากาศ",
+    "EE": "EE - ระบบไฟฟ้าและสื่อสาร",
     "UNCLASSIFIED": "อื่นๆ / ยังไม่ระบุหมวด",
 }
 
@@ -30,14 +31,18 @@ DISCIPLINE_COLORS = {
     "FP": "#DC2626",  # Crimson Red
     "SN": "#2563EB",  # Royal Blue
     "AC": "#0D9488",  # Teal
+    "EE": "#F59E0B",  # Amber Gold
     "UNCLASSIFIED": "#64748B",  # Slate
 }
+
+DISCIPLINE_ORDER = ["FP", "SN", "AC", "EE", "UNCLASSIFIED"]
 
 BUILDING_PATTERNS = [
     (r"building[\s_-]*a\b", "อาคารหลัก (Building A)"),
     (r"building[\s_-]*b\b", "อาคารจอดรถ (Building B)"),
     (r"building[\s_-]*c\b", "อาคารหอพัก (Building C)"),
     (r"building[\s_-]*d\b", "อาคารจัดเลี้ยง (Building D)"),
+    (r"_all_(fp|sn|ac|ee)\b", "รวมทุกอาคาร (All Buildings)"),
 ]
 
 REQUIRED_COLUMNS = [
@@ -119,6 +124,10 @@ def clean_boq_dataframe(df: pd.DataFrame) -> pd.DataFrame:
     df["Qty_Count"] = pd.to_numeric(df["Qty_Count"], errors="coerce").fillna(0).astype(int)
     df["Total_Length_m"] = pd.to_numeric(df["Total_Length_m"], errors="coerce").fillna(0.0)
     df["Total_Area_SqFt"] = pd.to_numeric(df["Total_Area_SqFt"], errors="coerce").fillna(0.0)
+    if "Total_Cost_THB" in df.columns:
+        df["Total_Cost_THB"] = pd.to_numeric(df["Total_Cost_THB"], errors="coerce").fillna(0.0)
+    else:
+        df["Total_Cost_THB"] = 0.0
 
     df["อาคาร"] = df["Source_File"].apply(extract_building_name)
     df["ระบบงาน"] = df["Discipline"].map(DISCIPLINE_LABELS).fillna(df["Discipline"])
@@ -168,6 +177,25 @@ def load_local_boq_cached(filepath: str, mtime: float) -> Tuple[pd.DataFrame, di
         return load_boq_from_bytes(f.read(), os.path.basename(filepath))
 
 
+def find_latest_progress_file() -> Optional[str]:
+    """ค้นหาไฟล์ project_progress_*.json ล่าสุดในโฟลเดอร์เดียวกับ app.py"""
+    search_dirs = [os.path.dirname(os.path.abspath(__file__)), os.getcwd()]
+    candidates: List[str] = []
+    for d in dict.fromkeys(search_dirs):
+        if os.path.isdir(d):
+            candidates.extend(glob.glob(os.path.join(d, "project_progress_*.json")))
+    if not candidates:
+        return None
+    candidates.sort(key=lambda p: (os.path.getmtime(p), os.path.basename(p)), reverse=True)
+    return candidates[0]
+
+
+@st.cache_data(show_spinner=False)
+def load_progress_cached(filepath: str, mtime: float) -> dict:
+    with open(filepath, "r", encoding="utf-8") as f:
+        return json.load(f)
+
+
 # ==============================================================================
 # CHART BUILDERS (PLOTLY)
 # ==============================================================================
@@ -182,6 +210,9 @@ def build_building_comparison_chart(df: pd.DataFrame, metric_choice: str):
     elif metric_choice == "พื้นที่ท่อลม (ตร.ฟ.)":
         sub = df[df["Category"] == "Ducts"]
         val_col, unit_lbl, fmt = "Total_Area_SqFt", "พื้นที่ผิวรวม (ตร.ฟ.)", ",.1f"
+    elif metric_choice == "ท่อและฟิตติ้งไฟฟ้า (ชิ้น)":
+        sub = df[df["Category"].isin(["Conduits", "Conduit Fittings"])]
+        val_col, unit_lbl, fmt = "Qty_Count", "จำนวนรวม (ชิ้น)", ",.0f"
     else:
         sub = df[df["Category"].isin(["Plumbing Fixtures", "Air Terminals"])]
         val_col, unit_lbl, fmt = "Qty_Count", "จำนวนรวม (ชุด)", ",.0f"
@@ -198,7 +229,7 @@ def build_building_comparison_chart(df: pd.DataFrame, metric_choice: str):
         y=val_col,
         color="Discipline",
         barmode="group",
-        category_orders={"อาคาร": bldg_order, "Discipline": ["FP", "SN", "AC", "UNCLASSIFIED"]},
+        category_orders={"อาคาร": bldg_order, "Discipline": DISCIPLINE_ORDER},
         color_discrete_map=DISCIPLINE_COLORS,
         labels={"อาคาร": "อาคาร", val_col: unit_lbl, "Discipline": "ระบบงาน"},
         text_auto=fmt,
@@ -229,7 +260,7 @@ def build_pipe_by_diameter_chart(df: pd.DataFrame):
         y="Total_Length_m",
         color="Discipline",
         barmode="stack",
-        category_orders={"Size_Spec": size_order, "Discipline": ["FP", "SN", "AC", "UNCLASSIFIED"]},
+        category_orders={"Size_Spec": size_order, "Discipline": DISCIPLINE_ORDER},
         color_discrete_map=DISCIPLINE_COLORS,
         labels={"Size_Spec": "ขนาดท่อ (DIA)", "Total_Length_m": "ความยาวรวม (เมตร)", "Discipline": "ระบบงาน"},
         text_auto=",.1f",
@@ -265,7 +296,7 @@ def build_fittings_breakdown_chart(df: pd.DataFrame):
         y="Sub_Type",
         color="Discipline",
         orientation="h",
-        category_orders={"Sub_Type": order, "Discipline": ["FP", "SN", "AC", "UNCLASSIFIED"]},
+        category_orders={"Sub_Type": order, "Discipline": DISCIPLINE_ORDER},
         color_discrete_map=DISCIPLINE_COLORS,
         labels={"Qty_Count": "จำนวนรวม (ชิ้น)", "Sub_Type": "ชนิดข้อต่อ", "Discipline": "ระบบงาน"},
         text_auto=",.0f",
@@ -318,9 +349,9 @@ def build_duct_area_chart(df: pd.DataFrame):
 # MAIN STREAMLIT APPLICATION
 # ==============================================================================
 def main():
-    st.title("🏗️ MEP BIM Quantity Dashboard")
+    st.title("🏗️ 5D MEP BIM Quantity & Progress Dashboard")
     st.caption(
-        "ระบบสรุปปริมาณงานระบบประกอบอาคารจากโมเดล Revit (FP / SN / AC) | โครงการ กฟภ. นครปฐม"
+        "ระบบสรุปปริมาณงานและติดตามความคืบหน้าโมเดล Revit (FP / SN / AC / EE) | โครงการสถาบันวิชาการ กฟภ. นครปฐม"
     )
 
     # --- Sidebar: File Loader ---
@@ -368,7 +399,7 @@ def main():
             df = df[df["อาคาร"] == sel_building]
 
         # 2. ระบบงาน (Discipline)
-        avail_disc = [d for d in ["FP", "SN", "AC", "UNCLASSIFIED"] if d in df["Discipline"].unique()]
+        avail_disc = [d for d in DISCIPLINE_ORDER if d in df["Discipline"].unique()]
         sel_disc = st.multiselect(
             "ระบบงาน (Discipline)",
             options=avail_disc,
@@ -409,30 +440,36 @@ def main():
     pipes_df = df[df["Category"] == "Pipes"]
     fittings_df = df[df["Category"] == "Pipe Fittings"]
     ducts_df = df[df["Category"] == "Ducts"]
+    duct_fit_df = df[df["Category"] == "Duct Fittings"]
+    conduits_df = df[df["Category"] == "Conduits"]
+    conduit_fit_df = df[df["Category"] == "Conduit Fittings"]
     fixtures_df = df[df["Category"] == "Plumbing Fixtures"]
     terminals_df = df[df["Category"] == "Air Terminals"]
 
     total_pipe_len = pipes_df["Total_Length_m"].sum()
     fp_pipe_len = pipes_df[pipes_df["Discipline"] == "FP"]["Total_Length_m"].sum()
     sn_pipe_len = pipes_df[pipes_df["Discipline"] == "SN"]["Total_Length_m"].sum()
+    ac_pipe_len = pipes_df[pipes_df["Discipline"] == "AC"]["Total_Length_m"].sum()
 
     total_fittings = int(fittings_df["Qty_Count"].sum())
     tee_cnt = int(fittings_df[fittings_df["Sub_Type"].str.contains("Tee|Wye", case=False, na=False)]["Qty_Count"].sum())
     elbow_cnt = int(fittings_df[fittings_df["Sub_Type"].str.contains("Elbow", case=False, na=False)]["Qty_Count"].sum())
     reducer_cnt = int(fittings_df[fittings_df["Sub_Type"].str.contains("Reducer", case=False, na=False)]["Qty_Count"].sum())
 
-    total_duct_area = ducts_df["Total_Area_SqFt"].sum()
+    total_duct_area = ducts_df["Total_Area_SqFt"].sum() + duct_fit_df["Total_Area_SqFt"].sum()
     total_duct_len = ducts_df["Total_Length_m"].sum()
+    total_duct_fit = int(duct_fit_df["Qty_Count"].sum())
 
-    fixture_cnt = int(fixtures_df["Qty_Count"].sum())
-    terminal_cnt = int(terminals_df["Qty_Count"].sum())
-    total_equip = fixture_cnt + terminal_cnt
+    conduit_cnt = int(conduits_df["Qty_Count"].sum())
+    conduit_fit_cnt = int(conduit_fit_df["Qty_Count"].sum())
+    total_ee = conduit_cnt + conduit_fit_cnt
+    total_cost = df["Total_Cost_THB"].sum()
 
     k1, k2, k3, k4 = st.columns(4)
     k1.metric(
         label="ความยาวท่อรวม (Pipes)",
         value=f"{total_pipe_len:,.2f} ม.",
-        delta=f"FP: {fp_pipe_len:,.1f} ม. | SN: {sn_pipe_len:,.1f} ม.",
+        delta=f"FP: {fp_pipe_len:,.1f} | SN: {sn_pipe_len:,.1f} | AC: {ac_pipe_len:,.1f} ม.",
         delta_color="off",
     )
     k2.metric(
@@ -442,15 +479,15 @@ def main():
         delta_color="off",
     )
     k3.metric(
-        label="พื้นที่ท่อลมรวม (AC Ducts)",
+        label="พื้นที่ท่อลมรวม (AC Ducts + Fittings)",
         value=f"{total_duct_area:,.2f} ตร.ฟ.",
-        delta=f"ความยาวท่อลมรวม {total_duct_len:,.2f} ม.",
+        delta=f"ท่อลม {total_duct_len:,.1f} ม. | ฟิตติ้ง {total_duct_fit:,} ชิ้น",
         delta_color="off",
     )
     k4.metric(
-        label="อุปกรณ์ปลายทาง (Fixtures & Grilles)",
-        value=f"{total_equip:,} ชุด",
-        delta=f"สุขภัณฑ์ {fixture_cnt:,} | หน้ากากแอร์ {terminal_cnt:,}",
+        label="ระบบไฟฟ้า (EE) & 5D Costing",
+        value=f"{total_ee:,} ชิ้น" if total_ee > 0 else f"฿{total_cost:,.0f}",
+        delta=f"คอนดูท {conduit_cnt:,} | ฟิตติ้ง {conduit_fit_cnt:,} | ฿{total_cost:,.2f}",
         delta_color="off",
     )
 
@@ -469,7 +506,7 @@ def main():
                 "ความยาวท่อ (เมตร)",
                 "จำนวนข้อต่อ (ชิ้น)",
                 "พื้นที่ท่อลม (ตร.ฟ.)",
-                "อุปกรณ์ปลายทาง (ชุด)",
+                "ท่อและฟิตติ้งไฟฟ้า (ชิ้น)",
             ],
             horizontal=True,
             label_visibility="collapsed",
@@ -514,15 +551,81 @@ def main():
     st.divider()
 
     # ==========================================================================
-    # SUMMARY TABLES (3 TABS)
+    # SUMMARY TABLES (5 TABS: PROGRESS, PIPES, AC, EE, RAW)
     # ==========================================================================
-    tab_pipe, tab_ac, tab_raw = st.tabs(
+    tab_prog, tab_pipe, tab_ac, tab_ee, tab_raw = st.tabs(
         [
+            "✅ ความคืบหน้า Checklist (FP / AC / SN / EE)",
             "📋 งานท่อและข้อต่อ (FP & SN)",
             "❄️ งานปรับอากาศและระบายอากาศ (AC)",
+            "⚡ งานระบบไฟฟ้า (EE)",
             "🔍 ตารางข้อมูลละเอียดทั้งหมด",
         ]
     )
+
+    with tab_prog:
+        prog_path = find_latest_progress_file()
+        if prog_path:
+            prog_data = load_progress_cached(prog_path, os.path.getmtime(prog_path))
+            wc = prog_data.get("weekly_comparison", {})
+            st.markdown(f"#### ภาพรวมความคืบหน้าโครงการ — {prog_data.get('week_label', '-')}")
+            p1, p2, p3 = st.columns(3)
+            delta_el = wc.get("delta_elements", 0)
+            prev_el = wc.get("prev_total_elements", 1)
+            pct_grow = (delta_el / prev_el * 100.0) if prev_el else 0.0
+            p1.metric("ชิ้นงาน MEP รวม (6 ตาราง BOQ)", f"{wc.get('curr_total_elements', 0):,} ชิ้น", f"+{delta_el:,} ชิ้น (+{pct_grow:.2f}% จากสัปดาห์ก่อน)")
+            p2.metric("ความยาวท่อรวมทั้งหมด", f"{wc.get('curr_pipe_m', 0):,.2f} ม.", f"+{wc.get('curr_pipe_m', 0) - wc.get('prev_pipe_m', 0):,.2f} ม. จากสัปดาห์ก่อน")
+            p3.metric("มูลค่าเบื้องต้น (5D Costing)", f"฿{wc.get('curr_cost_thb', 0):,.2f}", f"+฿{wc.get('curr_cost_thb', 0) - wc.get('prev_cost_thb', 0):,.2f} จากสัปดาห์ก่อน")
+
+            chk_rows = [
+                {
+                    "ระบบงาน": c["label"],
+                    "รหัส": c["code"],
+                    "เสร็จแล้ว (แผ่น)": c["done"],
+                    "ทั้งหมด (แผ่น)": c["total"],
+                    "คงเหลือ (แผ่น)": c["remaining"],
+                    "ความคืบหน้า (%)": c["pct"],
+                }
+                for c in prog_data.get("checklists", [])
+            ]
+            chk_df = pd.DataFrame(chk_rows)
+            col_cl, col_cr = st.columns([1.1, 1.0])
+            with col_cl:
+                st.dataframe(
+                    chk_df.drop(columns=["รหัส"]),
+                    use_container_width=True,
+                    hide_index=True,
+                    column_config={
+                        "ความคืบหน้า (%)": st.column_config.ProgressColumn("ความคืบหน้า (%)", min_value=0, max_value=100, format="%.2f%%"),
+                    },
+                )
+            with col_cr:
+                fig_chk = px.bar(
+                    chk_df, x="รหัส", y="ความคืบหน้า (%)", color="รหัส",
+                    color_discrete_map=DISCIPLINE_COLORS, text_auto=".2f",
+                    labels={"รหัส": "ระบบงาน", "ความคืบหน้า (%)": "ความคืบหน้า (%)"},
+                )
+                fig_chk.update_layout(height=280, margin=dict(l=10, r=10, t=15, b=10), showlegend=False, yaxis_range=[0, 105])
+                st.plotly_chart(fig_chk, use_container_width=True)
+
+            sel_chk_sys = st.selectbox("ดูรายละเอียดแผ่นแบบใน Checklist:", [c["label"] for c in prog_data.get("checklists", [])])
+            chosen = next((c for c in prog_data["checklists"] if c["label"] == sel_chk_sys), None)
+            if chosen:
+                st.dataframe(
+                    pd.DataFrame(chosen["items"]),
+                    use_container_width=True,
+                    hide_index=True,
+                    column_config={
+                        "building": "หมวด / อาคาร",
+                        "drawing_no": "รหัสแบบ",
+                        "description": "รายละเอียดแบบ",
+                        "scale": "มาตราส่วน",
+                        "done": st.column_config.CheckboxColumn("เสร็จแล้ว"),
+                        "note": "หมายเหตุ",
+                    },
+                )
+        else:
+            st.info("ยังไม่พบไฟล์ `project_progress_*.json` ในโฟลเดอร์แอป")
 
     with tab_pipe:
         st.markdown("#### 1. สรุปความยาวท่อแยกตามขนาด (Pipes)")
@@ -682,6 +785,49 @@ def main():
             )
         else:
             st.info("ไม่มีรายการหน้ากากแอร์ (Air Terminals) ในตัวกรองปัจจุบัน")
+
+    with tab_ee:
+        st.markdown("#### 1. สรุปปริมาณท่อร้อยสายไฟฟ้า (Electrical Conduits)")
+        if not conduits_df.empty:
+            con_sum = (
+                conduits_df.groupby(["Sub_Type", "System_Type", "Type", "Size_Spec"], as_index=False)
+                .agg(จำนวนท่อน=("Qty_Count", "sum"))
+                .sort_values(["Sub_Type", "Type"])
+            )
+            st.dataframe(
+                con_sum,
+                use_container_width=True,
+                hide_index=True,
+                column_config={
+                    "Sub_Type": "ประเภทท่อ",
+                    "System_Type": "ระบบ (Normal/EM)",
+                    "Type": "ชนิดท่อและชุดสาย",
+                    "Size_Spec": "ขนาดท่อ",
+                    "จำนวนท่อน": st.column_config.NumberColumn("จำนวนท่อน", format="%,d"),
+                },
+            )
+        else:
+            st.info("ไม่มีรายการท่อร้อยสายไฟฟ้า (Conduits) ในตัวกรองปัจจุบัน")
+
+        st.markdown("#### 2. สรุปปริมาณกล่องพักสายและข้อต่อไฟฟ้า (Conduit Fittings)")
+        if not conduit_fit_df.empty:
+            cf_sum = (
+                conduit_fit_df.groupby(["Sub_Type", "Family", "Type", "Size_Spec"], as_index=False)
+                .agg(จำนวนรวม_ชิ้น=("Qty_Count", "sum"))
+                .sort_values(["Sub_Type", "จำนวนรวม_ชิ้น"], ascending=[True, False])
+            )
+            st.dataframe(
+                cf_sum,
+                use_container_width=True,
+                hide_index=True,
+                column_config={
+                    "Sub_Type": "หมวดอุปกรณ์",
+                    "Size_Spec": "ขนาด",
+                    "จำนวนรวม_ชิ้น": st.column_config.NumberColumn("จำนวนรวม (ชิ้น)", format="%,d"),
+                },
+            )
+        else:
+            st.info("ไม่มีรายการฟิตติ้งคอนดูท (Conduit Fittings) ในตัวกรองปัจจุบัน")
 
     with tab_raw:
         search_kw = st.text_input(
